@@ -17,7 +17,7 @@ class Solution {
                 i++;
             }
             else{
-                area = (wid*height[i]);
+                area = (wid*height[j]);
                 i++;
                 j--;
             }
