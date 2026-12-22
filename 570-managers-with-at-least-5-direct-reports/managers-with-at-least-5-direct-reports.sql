@@ -1,7 +1,7 @@
 # Write your MySQL query statement below
-select e1.name
-from employee as  e1
-inner join employee as e2
-on e1.id = e2.managerid
-group by e2.managerid
-having count(e2.managerid) >=5;
+select e.name
+from Employee as e
+join Employee as em 
+on e.id = em.managerId
+group by em.managerId
+having count(*) >=5;
